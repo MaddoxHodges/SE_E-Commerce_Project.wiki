@@ -3,7 +3,7 @@ Completion of SRS document and an in depth analysis of systems that may be added
 
 
 Milestone 2:
-Finishing 
+ 
 
 
 Milestone 3:
