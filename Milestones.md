@@ -1,9 +1,8 @@
 Milestone 1:
-Completion of SRS document and an in depth analysis of systems that may be added in the future. Github Repo organization completed(branch creation, milestones, etc...), general tasks assigned. 
-
+Profile registry setup and first profile has been created
 
 Milestone 2:
- 
+Login/Logout system has an Admin, Buyer, and Seller account
 
 
 Milestone 3:
