@@ -1,7 +1,7 @@
 Aziz: Backend/SQL
 
-Noah: Frontend/GUI
+Noah: Frontend/UX-UI
 
 Maddox: Organization/Backend Security
 
-Alex: Backend/SQL
+Alex: Backend/SQL/Tester
