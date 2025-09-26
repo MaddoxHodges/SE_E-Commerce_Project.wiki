@@ -1,12 +1,9 @@
-Milestone 1:
-Profile registry setup and first profile has been created
+Sprint 2 Milestone:
+SRS final draft complete, started codebase, base website architecture, and developer roles assigned. 
 
-Milestone 2:
-Login/Logout system has an Admin, Buyer, and Seller account
-
-
-Milestone 3:
+Sprint 3 Milestone:
+Developers complete the merging of branch content into the main branch. Base functionality of website achieved. 
 
 
 
-Milestone 4:
+
